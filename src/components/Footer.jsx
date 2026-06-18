@@ -17,7 +17,7 @@ function Footer() {
           </a>
         </div>
         <p className="text-sm">
-          &copy; {new Date().getFullYear()} DapoerToeti. All rights reserved.
+          &copy; {new Date().getFullYear()} DapoerToeti. All rights reserved. by Rachmadinata, S.Kom
         </p>
       </div>
     </footer>
